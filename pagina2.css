@@ -1,0 +1,395 @@
+/* Reset y estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 50%, #9b59b6 100%);
+    background-attachment: fixed;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* Sección de bienvenida */
+.welcome-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #f9ca24);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientShift 3s ease infinite;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.user-info {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    margin: 0 auto;
+    animation: welcomeFadeIn 1s ease-out;
+}
+
+@keyframes welcomeFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#welcome-message {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+        .age-display {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #e74c3c;
+            min-height: 1.5rem;
+            animation: messageGlow 2s ease-in-out infinite alternate;
+        }
+
+        .age-input-btn {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+
+        .age-input-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(231, 76, 60, 0.5);
+        }
+
+        .age-input-btn.hidden {
+            display: none;
+        }@keyframes messageGlow {
+    from {
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    to {
+        text-shadow: 0 0 10px rgba(231, 76, 60, 0.5), 1px 1px 2px rgba(0,0,0,0.1);
+    }
+}
+
+/* Navegación */
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    min-width: 120px;
+}
+
+.btn-home {
+    background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+}
+
+.btn-page1 {
+    background: linear-gradient(45deg, #4ecdc4, #00b894);
+}
+
+.btn-page3 {
+    background: linear-gradient(45deg, #45b7d1, #3742fa);
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Galería */
+.gallery-container {
+    margin: 3rem 0;
+}
+
+.gallery-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: titlePulse 2s ease-in-out infinite;
+}
+
+@keyframes titlePulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.image-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    background: white;
+    transition: transform 0.3s ease;
+    height: 250px;
+}
+
+.image-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.image-item .img-front {
+    z-index: 2;
+}
+
+.image-item .img-back {
+    z-index: 1;
+}
+
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: white;
+    padding: 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    z-index: 10;
+}
+
+.image-item:hover .image-overlay {
+    transform: translateY(0);
+}
+
+.image-overlay h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.image-overlay p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* ANIMACIONES ESPECÍFICAS PARA CADA IMAGEN */
+
+/* Animación 1 - Fundido cruzado (Fade) */
+.animation-fade .img-front {
+    transition: opacity 0.8s ease-in-out;
+}
+
+.animation-fade:hover .img-front {
+    opacity: 0;
+}
+
+/* Animación 2 - Deslizamiento horizontal */
+.animation-slide-horizontal .img-front {
+    transition: transform 0.6s ease-in-out;
+}
+
+.animation-slide-horizontal:hover .img-front {
+    transform: translateX(-100%);
+}
+
+/* Animación 3 - Deslizamiento vertical */
+.animation-slide-vertical .img-front {
+    transition: transform 0.6s ease-in-out;
+}
+
+.animation-slide-vertical:hover .img-front {
+    transform: translateY(-100%);
+}
+
+/* Animación 4 - Zoom y cambio */
+.animation-zoom-swap .img-front {
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+.animation-zoom-swap:hover .img-front {
+    transform: scale(0);
+    opacity: 0;
+}
+
+.animation-zoom-swap .img-back {
+    transform: scale(0);
+    transition: transform 0.5s ease-in-out;
+}
+
+.animation-zoom-swap:hover .img-back {
+    transform: scale(1);
+}
+
+/* Animación 5 - Rotación 3D (Flip) */
+.animation-rotate-3d {
+    perspective: 1000px;
+}
+
+.animation-rotate-3d .img-front {
+    transition: transform 0.7s ease-in-out;
+    backface-visibility: hidden;
+}
+
+.animation-rotate-3d:hover .img-front {
+    transform: rotateY(180deg);
+}
+
+.animation-rotate-3d .img-back {
+    transform: rotateY(-180deg);
+    transition: transform 0.7s ease-in-out;
+    backface-visibility: hidden;
+}
+
+.animation-rotate-3d:hover .img-back {
+    transform: rotateY(0deg);
+}
+
+/* Animación 6 - Deslizamiento diagonal */
+.animation-diagonal .img-front {
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+}
+
+.animation-diagonal:hover .img-front {
+    transform: translate(-100%, -100%);
+    opacity: 0;
+}
+
+.animation-diagonal .img-back {
+    transform: translate(100%, 100%);
+    transition: transform 0.6s ease-in-out;
+}
+
+.animation-diagonal:hover .img-back {
+    transform: translate(0, 0);
+}
+
+/* Efectos hover generales */
+.image-item:hover {
+    z-index: 10;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+.info-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    margin: 3rem 0;
+    text-align: center;
+    animation: infoSlideIn 1s ease-out 0.5s both;
+}
+
+@keyframes infoSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.info-section h3 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.info-section p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .nav-btn {
+        width: 200px;
+    }
+}

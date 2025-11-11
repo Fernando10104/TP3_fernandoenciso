@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 3 - Calculadora</title>
+    <link rel="stylesheet" href="pagina3.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Título principal -->
+        <h1 class="main-title">🔢 Calculadora Matemática</h1>
+        
+        <!-- Navegación -->
+        <div class="navigation">
+            <button class="nav-btn btn-page1" onclick="goToPage('index.html')">
+                📄 bienvenida
+            </button>
+            <button class="nav-btn btn-page2" onclick="goToPage('pagina2.html')">
+                🖼️ galería
+            </button>
+        </div>
+
+        <!-- Descripción -->
+        <div class="description-section">
+            <p>Selecciona una operación matemática de la tabla y presiona el botón JS para realizar el cálculo</p>
+        </div>
+
+        <!-- Tabla de operaciones -->
+        <div class="table-container">
+            <table class="operations-table">
+                <thead>
+                    <tr>
+                        <th class="header-animated header-1">OPERACIÓN</th>
+                        <th class="header-animated header-2">DESCRIPCIÓN</th>
+                        <th class="header-animated header-3">BOTONES</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="operation-name">SUMA</td>
+                        <td class="operation-desc">Suma los 2 números ingresados</td>
+                        <td class="button-cell">
+                            <button class="js-button" onclick="performAddition()">Calcular</button>
+                        </td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="operation-name">DIVISIÓN</td>
+                        <td class="operation-desc">Divide el 1ro número con el 2do ingresado</td>
+                        <td class="button-cell">
+                            <button class="js-button" onclick="performDivision()">Calcular</button>
+                        </td>
+                    </tr>
+                    <tr class="table-row">
+                        <td class="operation-name">PROMEDIO</td>
+                        <td class="operation-desc">Promediar los 2 números ingresados</td>
+                        <td class="button-cell">
+                            <button class="js-button" onclick="performAverage()">Calcular</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Área de resultados -->
+        <div class="results-area">
+            <h3>🎯 Último Resultado:</h3>
+            <p id="last-result" class="result-display">Ningún cálculo realizado aún</p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 - Creado por Fernando</p>
+        </footer>
+    </div>
+
+    <script src="pagina3.js"></script>
+</body>
+</html>

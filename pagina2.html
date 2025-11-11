@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 2 - Galería de Imágenes</title>
+    <link rel="stylesheet" href="pagina2.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sección de bienvenida -->
+        <div class="welcome-section">
+            <h1 class="main-title">Galería de Imágenes Animadas</h1>
+            <div class="user-info">
+                <p id="welcome-message">¡Bienvenido a nuestra galería!</p>
+                <p id="age-message" class="age-display"></p>
+            </div>
+        </div>
+
+        <!-- Navegación -->
+        <div class="navigation">
+            <button class="nav-btn btn-page1" onclick="goToPage('index.html')">
+                📄 bienvenida
+            </button>
+            <button class="nav-btn btn-page3" onclick="goToPage('pagina3.html')">
+                📊 Calculadora
+            </button>
+        </div>
+
+        <!-- Galería de imágenes -->
+        <div class="gallery-container">
+            <h2 class="gallery-title">Explora Nuestra Colección</h2>
+            
+            <div class="gallery-grid">
+                <!-- Imagen 1 - Fundido cruzado -->
+                <div class="image-item animation-fade">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Montaña al amanecer">
+                    <img class="img-back" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400&h=400&fit=crop" alt="Atardecer en montaña">
+                    <div class="image-overlay">
+                        <h3>Montaña Majestuosa</h3>
+                        <p>Pasa el mouse para ver otro momento</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 2 - Deslizamiento horizontal -->
+                <div class="image-item animation-slide-horizontal">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=400&fit=crop" alt="Bosque encantado">
+                    <img class="img-back" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=400&h=400&fit=crop" alt="Camino en bosque">
+                    <div class="image-overlay">
+                        <h3>Bosque Encantado</h3>
+                        <p>Descubre otro sendero</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 3 - Deslizamiento vertical -->
+                <div class="image-item animation-slide-vertical">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=400&h=400&fit=crop" alt="Lago cristalino">
+                    <img class="img-back" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&h=400&fit=crop" alt="Reflejo en lago">
+                    <div class="image-overlay">
+                        <h3>Lago Cristalino</h3>
+                        <p>Reflejo mágico del paisaje</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 4 - Efecto Zoom -->
+                <div class="image-item animation-zoom-swap">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=400&h=400&fit=crop" alt="Océano infinito">
+                    <img class="img-back" src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=400&fit=crop" alt="Costa rocosa">
+                    <div class="image-overlay">
+                        <h3>Océano Infinito</h3>
+                        <p>Acércate a la costa</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 5 - Rotación 3D -->
+                <div class="image-item animation-rotate-3d">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=400&fit=crop" alt="Campo de flores">
+                    <img class="img-back" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop" alt="Flores silvestres">
+                    <div class="image-overlay">
+                        <h3>Campo de Flores</h3>
+                        <p>Gira para ver más colores</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 6 - Efecto diagonal -->
+                <div class="image-item animation-diagonal">
+                    <img class="img-front" src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=400&h=400&fit=crop" alt="Bosque otoñal">
+                    <img class="img-back" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfagxc1cwtn39utP8PHNZVnt5NAOTXdFbhAHGxMWIa77_cwS14ZaaKHoFMYJlc7Bbrzmo&usqp=CAU" alt="Árboles dorados">
+                    <div class="image-overlay">
+                        <h3>Bosque Otoñal</h3>
+                        <p>Otro ángulo del otoño</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 - Creado por Fernando</p>
+        </footer>
+    </div>
+
+    <script src="pagina2.js"></script>
+</body>
+</html>

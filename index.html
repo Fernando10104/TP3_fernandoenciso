@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal - Bienvenido</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sección de bienvenida -->
+        <div class="welcome-section">
+            <h1 class="main-title">Bienvenido a Nuestro Sitio Web</h1>
+            <div class="user-welcome">
+                <p id="welcome-message">¡Hola! Bienvenido a nuestra página</p>
+                <p id="user-display" class="user-name-display"></p>
+            </div>
+        </div>
+
+        <!-- Descripción de las páginas -->
+        <div class="description-section">
+            <h2>Explora Nuestras Páginas</h2>
+            <p class="main-description">
+                Descubre todo lo que tenemos para ofrecerte navegando por nuestras diferentes secciones.
+                Cada página contiene información única y valiosa diseñada especialmente para ti.
+            </p>
+        </div>
+
+        <!-- Botones de navegación -->
+        <div class="navigation-buttons">
+            <div class="page-card">
+                <button class="animated-button btn-page1" onclick="goToPage('index.html')">
+                    <span class="btn-icon">📊</span>
+                    <span class="btn-text">INICIO</span>
+                </button>
+                <p class="page-description">
+                    Esta es la pagina principal del sitio web. Aquí puedes encontrar enlaces a las otras secciones.
+                </p>
+            </div>
+
+            <div class="page-card">
+                <button class="animated-button btn-page2" onclick="goToPage('pagina2.html')">
+                    <span class="btn-icon">👥</span>
+                    <span class="btn-text">Galería</span>
+                </button>
+                <p class="page-description">
+                    Galería de imágenes animadas con efectos únicos. Incluye interacciones 
+                    JavaScript personalizadas según tu edad.
+                </p>
+            </div>
+
+            <div class="page-card">
+                <button class="animated-button btn-page3" onclick="goToPage('pagina3.html')">
+                    <span class="btn-icon">📚</span>
+                    <span class="btn-text">Calculadora</span>
+                </button>
+                <p class="page-description">
+                    Calculadora matemática con varias operaciones. Realiza cálculos interactivos 
+                    usando botones JavaScript.
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 - Creado por Fernando</p>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
